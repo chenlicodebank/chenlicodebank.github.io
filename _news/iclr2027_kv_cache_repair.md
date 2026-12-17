@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-My paper with Mahmoud Akl, *Which Key–Value Cache Compressions Can Continued Pretraining Repair?*, was accepted at ICLR 2027.
+My paper with Mahmoud Akl, _Which Key–Value Cache Compressions Can Continued Pretraining Repair?_, was accepted at ICLR 2027.
